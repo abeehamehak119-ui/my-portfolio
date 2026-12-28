@@ -187,7 +187,7 @@
 
     <!-- Navbar -->
     <header>
-        <div class="logo">MyPortfolio</div>
+        <div class="logo">my Website</div>
 
         <nav>
             <a href="#home">Home</a>
