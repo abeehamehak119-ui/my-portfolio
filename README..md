@@ -302,7 +302,7 @@
 
     <!-- Footer -->
     <footer>
-        <p>© 2026 Your Name. All Rights Reserved.</p>
+        <p>© 2026 AbeehaMehak. All Rights Reserved.</p>
     </footer>
 
 </body>
